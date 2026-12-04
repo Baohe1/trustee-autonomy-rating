@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "..."
+version: v0.1
+date-released: 2026-12-04
+license: CC-BY-4.0
+authors:
+  - family-names: "包"
+    given-names: "贺"
+    orcid: "https://orcid.org/0009-0007-9407-2863"
+keywords: ...
