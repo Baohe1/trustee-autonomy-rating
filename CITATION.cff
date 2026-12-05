@@ -1,11 +1,18 @@
-cff-version: 1.2.0
-message: "If you use this work, please cite it as below."
-title: "..."
-version: v0.1
-date-released: 2026-12-04
-license: CC-BY-4.0
-authors:
-  - family-names: "包"
-    given-names: "贺"
-    orcid: "https://orcid.org/0009-0007-9407-2863"
-keywords: ...
+cff-version:1.2.0
+留言：“请引用此作品。”
+标题："智能体执行前判定判据（含责任前移原则与人工带宽下限）""智能体执行前判定判据（含责任前移原则与人工带宽下限）"
+abstract: "面向智能体的执行前判定判据：四条判定原则、L0/L1/L2 三级分级、L2 三种控制配置与三步选择次序、边界规则、双指标验证口径，以及两个命名概念 RFA 与 HOF。"
+版本：v0.2
+发布日期：2026-12-05
+许可证：CC-BY-4.0
+作者：
+-姓氏："包"
+给定名称：“”贺"
+ORCID："https://orcid.org/0009-0007-9407-2863"
+关键字：
+-代理治理
+-自治级别
+-人的监督
+-决策权
+-责任
+-执行前决心
